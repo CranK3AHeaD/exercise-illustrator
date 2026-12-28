@@ -1,0 +1,10 @@
+{
+  "name": "exercise-illustrator",
+  "description": "Draws exercise illustrations in one consistent style, with the full range of motion as numbered phases.",
+  "version": "1.0.0",
+  "author": { "name": "CranK3AHeaD" },
+  "homepage": "https://github.com/CranK3AHeaD/exercise-illustrator",
+  "repository": "https://github.com/CranK3AHeaD/exercise-illustrator",
+  "license": "MIT",
+  "keywords": ["exercise", "illustration", "fitness", "stretching", "rehab"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "exercise-illustrator",
+  "owner": { "name": "CranK3AHeaD" },
+  "metadata": { "description": "Exercise illustrations with numbered phases in one consistent style." },
+  "plugins": [
+    {
+      "name": "exercise-illustrator",
+      "source": "./",
+      "description": "Draws exercise illustrations in one consistent style, with the full range of motion as numbered phases."
+    }
+  ]
+}

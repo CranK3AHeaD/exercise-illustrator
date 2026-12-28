@@ -10,6 +10,14 @@ It was built while illustrating more than 200 calisthenics and stretching exerci
 
 ## Install
 
+As a plugin in Claude Code:
+
+```
+/plugin install exercise-illustrator --marketplace CranK3AHeaD/exercise-illustrator
+```
+
+In the Claude app, choose *Add marketplace* and enter `CranK3AHeaD/exercise-illustrator`.
+
 With the `skills` installer:
 
 ```bash
