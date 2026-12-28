@@ -58,3 +58,7 @@ Replace `assets/style-reference.png` with a picture in your style and adapt `STY
 ## Limits
 
 The pictures are AI-generated and need a human check. Some poses fail repeatedly, for example hands resting on their backs. They are no substitute for advice from a physiotherapist.
+
+## License
+
+[MIT](LICENSE)
